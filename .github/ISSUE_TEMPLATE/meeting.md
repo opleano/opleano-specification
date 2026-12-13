@@ -1,4 +1,4 @@
-# [PROJECT NAME] TSC Meeting - <%= date.toFormat("MMMM d, yyyy") %>
+# Opleano TSC Meeting - <%= date.toFormat("MMMM d, yyyy") %>
 
 ## Date/Time
 

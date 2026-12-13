@@ -1,1 +1,3 @@
-_Use this file to list out any third-party dependencies used by this project. You may choose to point to a Gemfile or other language specific packaging file for details._
+# Third-party dependencies
+
+This repository contains specification material only and has no third-party dependencies at this time. Any dependency added later will be listed here.

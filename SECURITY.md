@@ -2,20 +2,16 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Opleano has not published a release yet, so no version is currently receiving security updates. This table will be filled in when the first release is made.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| Version | Supported |
+| ------- | --------- |
+| none    | n/a       |
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Do not report a suspected vulnerability in the public issue tracker.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+**TBD:** the private reporting channel (a security mailing list or GitHub private vulnerability reporting) has not been set up yet. Until it is, contact the project lead or a member of the Technical Steering Committee listed in [tsc/README.md](tsc/README.md) through the Open Mainframe Project, and do not post details in public channels.
+
+This section will also state how often reporters can expect an update and what to expect when a report is accepted or declined.
