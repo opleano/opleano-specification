@@ -40,9 +40,11 @@ You can connect with the community in a variety of ways...
 Opleano is related to the OpenTelemetry on Mainframe SIG, which aligns semantic conventions for mainframe telemetry.
 
 ## Contributing
+
 Anyone can contribute to the Opleano project - learn more at [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Governance
+
 Opleano is a project hosted by the [Open Mainframe Project](https://openmainframeproject.org). This project has established its own processes for managing day-to-day processes in the project at [GOVERNANCE.md](GOVERNANCE.md). The Technical Steering Committee members are listed in [tsc/README.md](tsc/README.md).
 
 ## License
@@ -50,4 +52,5 @@ Opleano is a project hosted by the [Open Mainframe Project](https://openmainfram
 Opleano is licensed under the [Apache License 2.0](LICENSE).
 
 ## Reporting Issues
+
 To report a problem, you can open an [issue](https://github.com/opleano/opleano-specification/issues) in this repository. If the issue is sensitive in nature or security related, do not report it in the issue tracker; follow [SECURITY.md](SECURITY.md).
