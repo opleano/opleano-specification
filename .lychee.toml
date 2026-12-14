@@ -1,0 +1,14 @@
+# lychee configuration (TOML syntax)
+
+# Accept 200..=204 and 403 (for anti-bot / invite redirect sites)
+accept = [200, 201, 202, 203, 204, 403]
+
+# Exclude mailto and protected external URLs
+exclude = [
+  '^mailto:',
+  '^https://slack\.openmainframeproject\.org',
+  '^https://join\.slack\.com'
+]
+
+max_retries = 3
+retry_wait_time = 2

@@ -1,0 +1,19 @@
+# markdownlint configuration
+# Default state for all rules
+default: true
+
+# MD013/line-length - Line length (disabled for specification & documentation text)
+MD013: false
+
+# MD024/no-duplicate-heading - Multiple headings with the same content (sibling only)
+MD024:
+  siblings_only: true
+
+# MD033/no-inline-html - Allow inline HTML (badges, tables, etc.)
+MD033: false
+
+# MD034/no-bare-urls - Allow bare URLs in issue templates / links
+MD034: false
+
+# MD041/first-line-heading - First line in a file should be a top-level heading (allow badges or notes before H1)
+MD041: false
